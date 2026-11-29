@@ -8,4 +8,8 @@ Fix initialising of variables to be consistent.
 
 Add Lua custom for loop iterators
 
-Add mark and sweep garbage collector
+Extend the standard library.
+
+Improve parser by adding multiline error handling.
+
+Add mark and sweep garbage collector to avoid cyclical references.
