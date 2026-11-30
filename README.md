@@ -6,7 +6,9 @@ Compile the project with CMake using Clang. Have not thought about compiler comp
 TODO:
 Fix initialising of variables to be consistent.
 
-Add Lua custom for loop iterators
+Implement global recursive counter.
+
+Add Lua custom for loop iterators.
 
 Extend the standard library.
 
