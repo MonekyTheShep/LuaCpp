@@ -80,7 +80,7 @@ class Compiler
         std::shared_ptr<Global> global;
 
         int scopeDepth;
-        int currentLine;
+        int currentLine; // Size_t later
     private:
         Compiler(Compiler *enclosing, std::shared_ptr<Global> global, std::string_view name, int arity, bool isVarArg)
         : function(std::make_shared<FunctionChunk>(FunctionChunk{{}, std::string(name), 0, arity, isVarArg}))

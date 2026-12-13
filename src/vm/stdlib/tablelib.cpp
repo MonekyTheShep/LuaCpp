@@ -32,9 +32,9 @@ int TableLib::unpack(VM &vm, std::span<Value> args)
     auto start = vm.argOpt<double>(args, 1, 1.0, "number value");
     auto stop = vm.argOpt<double>(args, 2, vm.length(table), "number value");
 
-    if (start > stop) return 0;
+    if (start > stop) return 0; // Prevent start from being greater than start.
 
-    int n = static_cast<int>(stop - start) + 1;
+    int n = static_cast<int>(stop - start) + 1; 
     while (start <= stop)
     {
         vm.push(table->get(vm, start++));

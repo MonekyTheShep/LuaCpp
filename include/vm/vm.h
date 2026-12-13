@@ -295,7 +295,7 @@ class VM
             }
         }
         
-    private:
+    private: // I will create an interface for all of these.
         friend struct CallVisitor;
 
         friend class VMRuntimeError;

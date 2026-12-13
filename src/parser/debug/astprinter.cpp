@@ -185,7 +185,7 @@ std::string AstPrinter::ExprVisitor::operator()(const TableExprDef &node) const
 {
 
     std::string result;
-    result += "{";
+    result.append("{");
 
     for (size_t i = 0; i < node.fields.size(); i++)
     {
